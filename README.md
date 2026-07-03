@@ -90,7 +90,7 @@ tests/test_api.py
 pytest -q
 ```
 
-These don't call OpenAI — they cover routing and the no-index case.
+These don't call OpenAI, they cover routing and the no-index case.
 
 ## TODO
 
